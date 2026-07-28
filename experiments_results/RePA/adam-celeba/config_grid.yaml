@@ -9,9 +9,6 @@ region_graph:
   - quad-graph
 num_units:
   - 512
-  - 1024
-  - 2048
-  - 4096
 lr:
   - 0.05
 dataset:

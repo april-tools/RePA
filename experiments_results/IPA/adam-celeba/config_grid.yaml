@@ -7,6 +7,8 @@ region_graph:
   - quad-graph
   - chow-liu-tree
 num_units:
+  - 128
+  - 256
   - 512
   - 1024
 lr:

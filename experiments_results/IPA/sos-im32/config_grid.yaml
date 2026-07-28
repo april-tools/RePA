@@ -38,4 +38,4 @@ one_patch:
 use_sos:
   - True
 path_trees:
-  - hclt_trees/imagenet32
+  - hclt_trees

@@ -42,6 +42,6 @@ one_patch:
 init:
   - pyjuice
 path_trees:
-  - hclt_trees/imagenet32
+  - hclt_trees
 tune_batch_size:
   - True

@@ -35,4 +35,4 @@ optimizer:
 one_patch:
   - True
 path_trees:
-  - hclt_trees/imagenet32
+  - hclt_trees
