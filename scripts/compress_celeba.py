@@ -32,6 +32,6 @@ for split in splits:
 
     images = torch.stack(images)  # shape (N,C,H,W)
 
-    torch.save(images, f"datasets/celeba_{split}.pt")
+    torch.save(images, f"datasets/celeba/celeba_{split}.pt")
 
     print(f"Saved celeba_{split}.npz with shape {images.shape}")
