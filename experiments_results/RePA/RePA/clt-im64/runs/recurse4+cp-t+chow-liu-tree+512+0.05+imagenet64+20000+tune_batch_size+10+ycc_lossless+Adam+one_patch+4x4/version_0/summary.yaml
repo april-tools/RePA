@@ -1,0 +1,19 @@
+command: "cli.py run-exp --config {\"circuit_type\": \"recurse\", \"recurse_chain\"\
+  : [[4,4]],\n\"layer_type\": \"cp-t\", \"region_graph\": \"chow-liu-tree\", \"num_units\"\
+  :512,\n\"lr\": 0.05, \"dataset\": \"imagenet64\", \"kernel_size\": [4,4], \"batch_size\"\
+  : 20000,\n\"tune_batch_size\": true, \"early_stopping_delta\": 10, \"colour_transform\"\
+  : \"ycc_lossless\",\n\"optimizer\":\"Adam\", \"one_patch\": true, \"experiment_path\"\
+  : \"experiments/recurse/clt-im64/\", \n\"path_trees\":\"hclt_trees/imagenet64\"\
+  \ }"
+end_datetime: '2026-04-29T20:24:52.856716'
+gpu:
+  available: true
+  compute_capability: '8.6'
+  device_index: 0
+  multi_processor_count: 84
+  name: NVIDIA RTX A6000
+  total_memory_gb: 50.91
+hostname: fubini.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-29T16:37:28.492007'
+status: SUCCESS

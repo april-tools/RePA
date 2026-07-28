@@ -1,0 +1,12 @@
+command: cli.py test-sampling --experiment experiments/article/bench-adam/ --use_gpu
+gpu:
+  available: true
+  compute_capability: '9.0'
+  device_index: 0
+  multi_processor_count: 132
+  name: NVIDIA H200
+  total_memory_gb: 150.12
+hostname: herman.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-02-23T21:44:03.128853'
+status: RUNNING

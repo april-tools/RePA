@@ -1,0 +1,54 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp-t",
+  "region_graph": "quad-graph", "num_units": 1024, "lr": 0.05, "dataset": "imagenet",
+  "kernel_size": [64, 64], "batch_size": 20000, "tune_batch_size": true, "early_stopping_delta":
+  30, "colour_transform": "ycc_lossless", "optimizer": "Adam", "one_patch": true,
+  "experiment_path": "experiments/article/bench-imagenet-64/"}'
+end_datetime: '2026-04-17T14:26:15.548081'
+exception: CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity
+  of 44.40 GiB of which 13.31 MiB is free. Including non-PyTorch memory, this process
+  has 44.38 GiB memory in use. Of the allocated memory 43.95 GiB is allocated by PyTorch,
+  and 19.11 MiB is reserved by PyTorch but unallocated. If reserved but unallocated
+  memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to
+  avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40S
+  total_memory_gb: 47.68
+hostname: scotia02.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-17T14:25:44.632956'
+status: FAILED
+trace: "Traceback (most recent call last):\n  File \"/home/s2893001/projects/pconv/src/benchmark_logic.py\"\
+  , line 571, in benchmark\n    find_and_set_batch_size(trainer, light_mode, datamodule,\
+  \ config)\n  File \"/home/s2893001/projects/pconv/src/batch_size_finder.py\", line\
+  \ 20, in find_and_set_batch_size\n    tuner.scale_batch_size(\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/tuner/tuning.py\"\
+  , line 108, in scale_batch_size\n    self._trainer.fit(model, train_dataloaders,\
+  \ val_dataloaders, datamodule)\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 584, in fit\n    call._call_and_handle_interrupt(\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py\"\
+  , line 49, in _call_and_handle_interrupt\n    return trainer_fn(*args, **kwargs)\n\
+  \           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 630, in _fit_impl\n    self._run(model, ckpt_path=ckpt_path, weights_only=weights_only)\n\
+  \  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 1053, in _run\n    self.strategy.setup(self)\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/strategies/strategy.py\"\
+  , line 155, in setup\n    self.model_to_device()\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/strategies/single_device.py\"\
+  , line 79, in model_to_device\n    self.model.to(self.root_device)\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/fabric/utilities/device_dtype_mixin.py\"\
+  , line 59, in to\n    return super().to(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/torch/nn/modules/module.py\"\
+  , line 1371, in to\n    return self._apply(convert)\n           ^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/torch/nn/modules/module.py\"\
+  , line 930, in _apply\n    module._apply(fn)\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/torch/nn/modules/module.py\"\
+  , line 930, in _apply\n    module._apply(fn)\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/torch/nn/modules/module.py\"\
+  , line 930, in _apply\n    module._apply(fn)\n  [Previous line repeated 3 more times]\n\
+  \  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/torch/nn/modules/module.py\"\
+  , line 957, in _apply\n    param_applied = fn(param)\n                    ^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/torch/nn/modules/module.py\"\
+  , line 1357, in convert\n    return t.to(\n           ^^^^^\ntorch.OutOfMemoryError:\
+  \ CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of\
+  \ 44.40 GiB of which 13.31 MiB is free. Including non-PyTorch memory, this process\
+  \ has 44.38 GiB memory in use. Of the allocated memory 43.95 GiB is allocated by\
+  \ PyTorch, and 19.11 MiB is reserved by PyTorch but unallocated. If reserved but\
+  \ unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True\
+  \ to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"

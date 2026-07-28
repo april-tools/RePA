@@ -1,0 +1,77 @@
+clt_tree: &id001
+- 1
+- 2
+- 6
+- 2
+- 0
+- 1
+- 22
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- 11
+- -1
+- 16
+- 17
+- 18
+- 16
+- 17
+- 18
+- 19
+- 20
+- 21
+- 22
+- 23
+- 24
+- 25
+- 26
+- 27
+- 36
+- 32
+- 33
+- 34
+- 20
+- 33
+- 34
+- 35
+- 36
+- 37
+- 38
+- 39
+- 40
+- 41
+- 42
+- 43
+config:
+  batch_size: 5000
+  channel: 3
+  circuit_type: recurse
+  colour_transform: ycc_lossless
+  dataset: celeba
+  early_stopping_delta: 10
+  experiment_path: experiments/recurse/clt-celeba/
+  image_size: !!python/tuple
+  - 64
+  - 64
+  kernel_size:
+  - 4
+  - 4
+  layer_type: cp-t
+  lr: 0.05
+  num_units: 512
+  one_patch: true
+  optimizer: Adam
+  path_trees: hclt_trees/celeba
+  recurse_chain:
+  - - 4
+    - 4
+  region_graph: chow-liu-tree
+  tree_chain:
+  - *id001
+  tune_batch_size: true
+load_composite: false

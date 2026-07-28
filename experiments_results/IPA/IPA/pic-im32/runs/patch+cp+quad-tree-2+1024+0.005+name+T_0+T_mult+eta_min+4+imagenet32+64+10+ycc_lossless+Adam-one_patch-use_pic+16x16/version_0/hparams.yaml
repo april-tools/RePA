@@ -1,0 +1,29 @@
+clt_tree: null
+config:
+  accumulate_grad: 4
+  batch_size: 64
+  channel: 3
+  circuit_type: patch
+  colour_transform: ycc_lossless
+  dataset: imagenet32
+  early_stopping_delta: 10
+  experiment_path: experiments/article/bench-pic/
+  image_size: !!python/tuple
+  - 32
+  - 32
+  kernel_size:
+  - 16
+  - 16
+  layer_type: cp
+  lr: 0.005
+  num_units: 1024
+  one_patch: true
+  optimizer: Adam
+  region_graph: quad-tree-2
+  scheduler:
+    T_0: 500
+    T_mult: 1
+    eta_min: 1e-4
+    name: cosine_annealing
+  use_pic: true
+load_composite: false

@@ -1,0 +1,23 @@
+command: 'cli.py run-exp --config {
+
+  "circuit_type":"recurse","kernel_size":[32,32], "dataset":"imagenet32","recurse_chain":[[2,2],[4,4],[4,4]],
+
+  "lr":0.05,"num_units": 1024,  "region_graph":"chow-liu-tree",
+
+  "batch_size":20000, "tune_batch_size": true, "experiment_path":"experiments/recurse/clt",
+
+  "layer_type":"cp-t","one_patch":true, "colour_transform":"ycc_lossless", "early_stopping_delta":10,
+
+  "path_trees":"hclt_trees","patch_ckpt":"experiments/recurse/clt/runs/recurse+imagenet324-4+0.05+1024+chow-liu-tree+20000+tune_batch_size+cp-t+one_patch+ycc_lossless+10+hclt_trees+16x16/version_0/checkpoints/epoch=13-step=672.ckpt"}'
+end_datetime: '2026-04-19T20:56:16.888673'
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40
+  total_memory_gb: 47.68
+hostname: murgia.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-19T12:26:30.274944'
+status: SUCCESS

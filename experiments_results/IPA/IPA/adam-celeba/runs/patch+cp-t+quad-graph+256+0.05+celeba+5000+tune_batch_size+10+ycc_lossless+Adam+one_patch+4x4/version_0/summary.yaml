@@ -1,0 +1,17 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp-t",
+  "region_graph": "quad-graph", "num_units": 256, "lr": 0.05, "dataset": "celeba",
+  "kernel_size": [4, 4], "batch_size": 5000, "tune_batch_size": true, "early_stopping_delta":
+  10, "colour_transform": "ycc_lossless", "optimizer": "Adam", "one_patch": true,
+  "path_trees": "hclt_trees/celeba", "experiment_path": "experiments/article/bench-celeba/"}'
+end_datetime: '2026-04-30T18:42:55.602354'
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40S
+  total_memory_gb: 47.68
+hostname: scotia03.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-30T17:04:38.713166'
+status: SUCCESS

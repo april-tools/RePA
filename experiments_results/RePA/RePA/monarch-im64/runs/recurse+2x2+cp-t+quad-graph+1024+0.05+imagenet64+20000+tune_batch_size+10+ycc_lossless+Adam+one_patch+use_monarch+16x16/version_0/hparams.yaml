@@ -1,0 +1,27 @@
+clt_tree: null
+config:
+  batch_size: 20000
+  channel: 3
+  circuit_type: recurse
+  colour_transform: ycc_lossless
+  dataset: imagenet64
+  early_stopping_delta: 10
+  experiment_path: experiments/recurse/bench-monarch-im64
+  image_size: !!python/tuple
+  - 64
+  - 64
+  kernel_size:
+  - 16
+  - 16
+  layer_type: cp-t
+  lr: 0.05
+  num_units: 1024
+  one_patch: true
+  optimizer: Adam
+  recurse_size:
+  - 2
+  - 2
+  region_graph: quad-graph
+  tune_batch_size: true
+  use_monarch: true
+load_composite: false

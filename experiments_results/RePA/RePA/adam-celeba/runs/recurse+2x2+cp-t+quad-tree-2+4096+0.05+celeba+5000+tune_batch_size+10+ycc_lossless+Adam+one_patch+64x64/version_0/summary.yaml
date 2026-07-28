@@ -1,0 +1,16 @@
+command: 'cli.py run-exp --config {"circuit_type": "recurse", "recurse_size": [2,
+  2], "layer_type": "cp-t", "region_graph": "quad-tree-2", "num_units": 4096, "lr":
+  0.05, "dataset": "celeba", "kernel_size": [64, 64], "batch_size": 5000, "tune_batch_size":
+  true, "early_stopping_delta": 10, "colour_transform": "ycc_lossless", "optimizer":
+  "Adam", "one_patch": true, "experiment_path": "experiments/recurse/test-large-celeba/"}'
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40S
+  total_memory_gb: 47.68
+hostname: scotia02.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-18T01:42:49.505002'
+status: RUNNING

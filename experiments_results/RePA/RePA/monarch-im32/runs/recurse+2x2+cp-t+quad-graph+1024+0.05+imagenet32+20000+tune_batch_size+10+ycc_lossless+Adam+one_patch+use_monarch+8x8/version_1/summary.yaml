@@ -1,0 +1,13 @@
+command: cli.py run-exp-kube -e experiments/recurse/bench-monarch/
+end_datetime: '2026-04-13T21:34:57.281592'
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40
+  total_memory_gb: 47.68
+hostname: murgia.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-13T16:50:20.172944'
+status: SUCCESS

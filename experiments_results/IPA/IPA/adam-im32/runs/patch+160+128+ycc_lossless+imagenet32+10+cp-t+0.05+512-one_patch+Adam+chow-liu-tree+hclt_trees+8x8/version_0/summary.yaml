@@ -1,0 +1,21 @@
+command: "cli.py run-exp --config {\n    \"accumulate_grad\": 160,\n    \"batch_size\"\
+  : 128,\n    \"channel\": 3,\n    \"circuit_type\": \"patch\",\n    \"colour_transform\"\
+  : \"ycc_lossless\",\n    \"dataset\": \"imagenet32\",\n    \"early_stopping_delta\"\
+  : 10,\n    \"experiment_path\": \"experiments/article/bench-adam/\",\n    \"image_size\"\
+  : [\n        32,\n        32\n    ],\n    \"kernel_size\": [\n        8,\n     \
+  \   8\n    ],\n    \"layer_type\": \"cp-t\",\n    \"lr\": 0.05,\n    \"num_units\"\
+  : 512,\n    \"one_patch\": true,\n    \"optimizer\": \"Adam\",\n    \"region_graph\"\
+  : \"chow-liu-tree\",\n    \"path_trees\":\"hclt_trees\"\n}"
+end_datetime: '2026-03-03T08:37:55.863101'
+exception: ''
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40
+  total_memory_gb: 47.68
+hostname: murgia.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-03-03T08:32:00.529620'
+status: FAILED

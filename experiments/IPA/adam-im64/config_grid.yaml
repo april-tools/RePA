@@ -1,0 +1,36 @@
+circuit_type:
+  - patch
+layer_type:
+  - cp-t
+region_graph:
+  - quad-tree-2
+  - quad-graph
+  - chow-liu-tree
+num_units:
+  - 512
+  - 1024
+lr:
+  - 0.05
+dataset:
+  - imagenet
+kernel_size:
+  - [2, 2]
+  - [4, 4]
+  - [8, 8]
+  - [16, 16]
+  - [32, 32]
+  - [64, 64]
+batch_size:
+  - 20_000
+tune_batch_size:
+  - True
+early_stopping_delta:
+  - 30
+colour_transform:
+  - ycc_lossless
+optimizer:
+  - Adam
+one_patch:
+  - True
+path_trees:
+  - hclt_trees/imagenet64

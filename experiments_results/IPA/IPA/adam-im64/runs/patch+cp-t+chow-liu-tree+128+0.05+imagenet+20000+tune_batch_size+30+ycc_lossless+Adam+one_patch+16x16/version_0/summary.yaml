@@ -1,0 +1,17 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp-t",
+  "region_graph": "chow-liu-tree", "num_units": 128, "lr": 0.05, "dataset": "imagenet",
+  "kernel_size": [16, 16], "batch_size": 20000, "tune_batch_size": true, "early_stopping_delta":
+  30, "colour_transform": "ycc_lossless", "optimizer": "Adam", "one_patch": true,
+  "path_trees": "hclt_trees/imagenet64", "experiment_path": "experiments/article/bench-imagenet-64/"}'
+end_datetime: '2026-05-01T07:20:23.568636'
+gpu:
+  available: true
+  compute_capability: '8.6'
+  device_index: 0
+  multi_processor_count: 84
+  name: NVIDIA A40
+  total_memory_gb: 47.71
+hostname: crannog06.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-05-01T02:20:43.295779'
+status: SUCCESS

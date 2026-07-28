@@ -1,0 +1,23 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp", "region_graph":
+  "chow-liu-tree", "num_units": 1024, "lr": 0.05, "accumulate_grad": 160, "dataset":
+  "imagenet32", "kernel_size": [32, 32], "batch_size": 128, "early_stopping_delta":
+  10, "colour_transform": "ycc_lossless", "optimizer": "Adam", "one_patch": true,
+  "experiment_path": "experiments/article/bench-adam/"}'
+end_datetime: '2026-02-06T10:41:48.764960'
+exception: CUDA out of memory. Tried to allocate 12.00 GiB. GPU 0 has a total capacity
+  of 44.43 GiB of which 4.02 GiB is free. Including non-PyTorch memory, this process
+  has 40.40 GiB memory in use. Of the allocated memory 38.60 GiB is allocated by PyTorch,
+  and 1.51 GiB is reserved by PyTorch but unallocated. If reserved but unallocated
+  memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to
+  avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+gpu:
+  available: true
+  compute_capability: '8.6'
+  device_index: 0
+  multi_processor_count: 84
+  name: NVIDIA A40
+  total_memory_gb: 47.71
+hostname: crannog06.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-02-06T10:41:25.527570'
+status: FAILED

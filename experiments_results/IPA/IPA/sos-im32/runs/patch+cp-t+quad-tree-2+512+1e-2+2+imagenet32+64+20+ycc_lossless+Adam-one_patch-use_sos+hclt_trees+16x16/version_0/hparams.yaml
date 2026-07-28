@@ -1,0 +1,25 @@
+clt_tree: null
+config:
+  accumulate_grad: 2
+  batch_size: 64
+  channel: 3
+  circuit_type: patch
+  colour_transform: ycc_lossless
+  dataset: imagenet32
+  early_stopping_delta: 20
+  experiment_path: experiments/article/bench-sos
+  image_size: !!python/tuple
+  - 32
+  - 32
+  kernel_size:
+  - 16
+  - 16
+  layer_type: cp-t
+  lr: 1e-2
+  num_units: 512
+  one_patch: true
+  optimizer: Adam
+  path_trees: hclt_trees
+  region_graph: quad-tree-2
+  use_sos: true
+load_composite: false

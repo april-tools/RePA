@@ -1,0 +1,36 @@
+clt_tree:
+- 4
+- 0
+- 0
+- 1
+- -1
+- 4
+- 4
+- 5
+- 4
+- 8
+- 8
+- 9
+config:
+  batch_size: 5000
+  channel: 3
+  circuit_type: patch
+  colour_transform: ycc_lossless
+  dataset: celeba
+  early_stopping_delta: 10
+  experiment_path: experiments/article/bench-celeba/
+  image_size: !!python/tuple
+  - 64
+  - 64
+  kernel_size:
+  - 2
+  - 2
+  layer_type: cp-t
+  lr: 0.05
+  num_units: 1024
+  one_patch: true
+  optimizer: Adam
+  path_trees: hclt_trees/celeba
+  region_graph: chow-liu-tree
+  tune_batch_size: true
+load_composite: false

@@ -1,0 +1,2 @@
+,Unnamed: 0.1,Unnamed: 0,flops_train,flops_test,max_train_memory,train_step_time,val_step_time,number_parameters,max_test_memory,test_step_time
+0,0,0,6342180864,2114060288,0.496743936,0.0235674455761909,0.0055706463754177,8355968,0.488201728,0.003660918679088354

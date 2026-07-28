@@ -1,0 +1,99 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  generateName: s2893001-train-composite-
+  labels:
+    kueue.x-k8s.io/queue-name: eidf029ns-user-queue
+    eidf/user: s2893001-infk8s
+
+spec:
+  parallelism: 4 # Only 4 GPUs used at once
+  completions: $TOTAL_EXP # Total 100 experiments
+  completionMode: Indexed # This enables the JOB_COMPLETION_INDEX
+  backoffLimit: $TOTAL_EXP # Continue running even if one pod OOM
+  activeDeadlineSeconds: 432000
+  template:
+    spec:
+      activeDeadlineSeconds: 432000
+      restartPolicy: Never
+      containers:
+        - name: patch-wise-pc
+          image: chbricout/patch-wise-pc:latest
+          command:
+            - sh
+            - -c
+            - >
+              cd /code/patch-wise-pc;
+              pip uninstall libcirkit -y;
+              pip install -e ./cirkit ;
+              mkdir -p experiments/$EXP;
+              cp fixed_experiments/$EXP/config_grid.yaml  experiments/$EXP/;
+              ls -l -a -h;
+              python3 cli.py  run-exp-kube -e experiments/$EXP $END_OF_CMD
+          resources:
+            requests:
+              cpu: 20
+              memory: "60Gi"
+            limits:
+              cpu: 20
+              memory: "60Gi"
+              nvidia.com/gpu: 1
+          volumeMounts:
+            - mountPath: /code
+              name: github-code
+            - mountPath: /code/patch-wise-pc/datasets
+              name: dataset
+            - mountPath: /code/patch-wise-pc/experiments
+              name: output
+            - mountPath: /dev/shm
+              name: dshm
+      initContainers:
+        - name: lightweight-git-container
+          image: cicirello/alpine-plus-plus
+          command:
+            - sh
+            - -c
+            - >
+              apk add openssh;
+              tree /root/.ssh;
+              which ssh;
+              cd /code;
+              cp /secrets/ssh-privatekey /root/.ssh/id_ed25519;
+              chmod 600 /root/.ssh/id_ed25519;  
+              git -c core.sshCommand="ssh -i /root/.ssh/id_ed25519 -o StrictHostKeyChecking=no"  clone --recursive git@github.com:chbricout/patch-wise-pc.git;
+              mv /code/patch-wise-pc/experiments /code/patch-wise-pc/fixed_experiments;
+              chown -R 1001:1001 /code/patch-wise-pc
+          resources:
+            requests:
+              cpu: 1
+              memory: "4Gi"
+            limits:
+              cpu: 1
+              memory: "8Gi"
+          volumeMounts:
+            - mountPath: /code
+              name: github-code
+            - mountPath: /secrets
+              name: ssh-key-volume
+            - mountPath: /root/.ssh
+              name: ssh-root
+      volumes:
+        - name: ssh-key-volume
+          secret:
+            secretName: s2893001-ssh-secret
+        - name: ssh-root
+          emptyDir:
+            sizeLimit: 5Gi
+        - name: dataset
+          persistentVolumeClaim:
+            claimName: s2893001-computer-vision-dataset
+        - name: output
+          persistentVolumeClaim:
+            claimName: s2893001-patch-wise-output
+        - name: github-code
+          emptyDir:
+            sizeLimit: 20Gi
+        - name: dshm #needed to increase share memory
+          emptyDir:
+            medium: Memory # lives in RAM
+            sizeLimit: 16Gi

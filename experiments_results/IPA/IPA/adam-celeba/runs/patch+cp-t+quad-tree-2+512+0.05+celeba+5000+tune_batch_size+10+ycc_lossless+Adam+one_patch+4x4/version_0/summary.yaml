@@ -1,0 +1,21 @@
+command: /disk/scratch/s2893001/pconv/.conda/lib/python3.11/site-packages/ray/_private/workers/default_worker.py
+  --node-ip-address=129.215.33.19 --node-manager-port=35313 --object-store-name=/disk/scratch/s2893001/ray_tmp/session_2026-04-16_19-42-47_008279_1146579/sockets/plasma_store
+  --raylet-name=/disk/scratch/s2893001/ray_tmp/session_2026-04-16_19-42-47_008279_1146579/sockets/raylet
+  --redis-address=None --metrics-agent-port=34404 --logging-rotate-bytes=536870912
+  --logging-rotate-backup-count=5 --runtime-env-agent-port=59053 --gcs-address=129.215.33.19:57488
+  --session-name=session_2026-04-16_19-42-47_008279_1146579 --temp-dir=/disk/scratch/s2893001/ray_tmp
+  --webui= --cluster-id=950e49949912a187369c36f49dbfcef2a2098f6f251007cdd7c2e2b9 --startup-token=1
+  --worker-launch-time-ms=1776364969862 --node-id=42582fd7163ba8e5cae834771fb9e05b3320cd7070a2d1c3fbd02350
+  --runtime-env-hash=0
+end_datetime: '2026-04-16T21:02:13.288558'
+gpu:
+  available: true
+  compute_capability: '8.6'
+  device_index: 0
+  multi_processor_count: 84
+  name: NVIDIA RTX A6000
+  total_memory_gb: 50.91
+hostname: fubini.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-16T19:42:55.864709'
+status: SUCCESS

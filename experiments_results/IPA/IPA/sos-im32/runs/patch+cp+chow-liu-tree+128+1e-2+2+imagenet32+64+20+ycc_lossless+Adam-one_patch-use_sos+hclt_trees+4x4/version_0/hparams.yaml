@@ -1,0 +1,73 @@
+clt_tree:
+- 4
+- 0
+- 1
+- 2
+- 5
+- 6
+- 7
+- 11
+- 12
+- 8
+- 9
+- 10
+- 13
+- 14
+- 15
+- 31
+- 20
+- 16
+- 17
+- 18
+- 21
+- 22
+- -1
+- 22
+- 25
+- 26
+- 27
+- 23
+- 29
+- 30
+- 31
+- 27
+- 33
+- 34
+- 35
+- 19
+- 32
+- 36
+- 37
+- 38
+- 41
+- 42
+- 43
+- 39
+- 45
+- 46
+- 47
+- 43
+config:
+  accumulate_grad: 2
+  batch_size: 64
+  channel: 3
+  circuit_type: patch
+  colour_transform: ycc_lossless
+  dataset: imagenet32
+  early_stopping_delta: 20
+  experiment_path: experiments/article/bench-sos
+  image_size: !!python/tuple
+  - 32
+  - 32
+  kernel_size:
+  - 4
+  - 4
+  layer_type: cp
+  lr: 1e-2
+  num_units: 128
+  one_patch: true
+  optimizer: Adam
+  path_trees: hclt_trees
+  region_graph: chow-liu-tree
+  use_sos: true
+load_composite: false

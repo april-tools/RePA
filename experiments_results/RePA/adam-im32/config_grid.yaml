@@ -1,0 +1,36 @@
+circuit_type:
+  - recurse
+recurse_size:
+  - [2, 2]
+layer_type:
+  - cp-t
+  - cp
+region_graph:
+  - quad-tree-2
+  - quad-graph
+num_units:
+  - 512
+  - 1024
+  - 2048
+lr:
+  - 0.05
+dataset:
+  - imagenet32
+kernel_size:
+  - [2, 2]
+  - [4, 4]
+  - [8, 8]
+  - [16, 16]
+  - [32, 32]
+batch_size:
+  - 20_000
+tune_batch_size:
+  - True
+early_stopping_delta:
+  - 10
+colour_transform:
+  - ycc_lossless
+optimizer:
+  - Adam
+one_patch:
+  - True

@@ -1,0 +1,17 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp-t",
+  "region_graph": "quad-tree-2", "num_units": 1024, "lr": 0.05, "dataset": "imagenet",
+  "kernel_size": [8, 8], "batch_size": 20000, "tune_batch_size": true, "early_stopping_delta":
+  30, "colour_transform": "ycc_lossless", "optimizer": "Adam", "one_patch": true,
+  "experiment_path": "experiments/article/bench-imagenet-64/"}'
+end_datetime: '2026-04-14T20:49:54.519051'
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40S
+  total_memory_gb: 47.68
+hostname: scotia03.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-13T20:13:01.758166'
+status: SUCCESS

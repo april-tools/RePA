@@ -1,0 +1,14 @@
+command: cli.py run-exp-kube -e experiments/recurse/bench-monarch
+end_datetime: '2026-04-16T11:19:43.945107'
+gpu:
+  available: true
+  compute_capability: '8.0'
+  device_index: 0
+  multi_processor_count: 108
+  name: NVIDIA A100-SXM4-40GB
+  total_memory_gb: 42.41
+hostname: s2893001-train-composite-499c6-6
+python_version: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:46:25)
+  [GCC 14.3.0]
+start_datetime: '2026-04-14T00:11:08.011608'
+status: SUCCESS

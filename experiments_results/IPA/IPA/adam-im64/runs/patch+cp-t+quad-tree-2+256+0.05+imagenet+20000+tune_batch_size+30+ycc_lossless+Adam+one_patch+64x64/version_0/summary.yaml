@@ -1,0 +1,71 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp-t",
+  "region_graph": "quad-tree-2", "num_units": 256, "lr": 0.05, "dataset": "imagenet",
+  "kernel_size": [64, 64], "batch_size": 20000, "tune_batch_size": true, "early_stopping_delta":
+  30, "colour_transform": "ycc_lossless", "optimizer": "Adam", "one_patch": true,
+  "path_trees": "hclt_trees/imagenet64", "experiment_path": "experiments/article/bench-imagenet-64/"}'
+end_datetime: '2026-04-30T22:36:16.000595'
+exception: CUDA out of memory. Tried to allocate 4.22 GiB. GPU 0 has a total capacity
+  of 44.43 GiB of which 2.32 GiB is free. Including non-PyTorch memory, this process
+  has 42.10 GiB memory in use. Of the allocated memory 41.67 GiB is allocated by PyTorch,
+  and 115.52 MiB is reserved by PyTorch but unallocated. If reserved but unallocated
+  memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to
+  avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+gpu:
+  available: true
+  compute_capability: '8.6'
+  device_index: 0
+  multi_processor_count: 84
+  name: NVIDIA A40
+  total_memory_gb: 47.71
+hostname: crannog06.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-30T22:09:44.080166'
+status: FAILED
+trace: "Traceback (most recent call last):\n  File \"/home/s2893001/projects/pconv/src/benchmark_logic.py\"\
+  , line 586, in benchmark\n    trainer.fit(light_mode, datamodule=datamodule)\n \
+  \ File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 584, in fit\n    call._call_and_handle_interrupt(\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py\"\
+  , line 49, in _call_and_handle_interrupt\n    return trainer_fn(*args, **kwargs)\n\
+  \           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 630, in _fit_impl\n    self._run(model, ckpt_path=ckpt_path, weights_only=weights_only)\n\
+  \  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 1079, in _run\n    results = self._run_stage()\n              ^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 1123, in _run_stage\n    self.fit_loop.run()\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/loops/fit_loop.py\"\
+  , line 217, in run\n    self.advance()\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/loops/fit_loop.py\"\
+  , line 465, in advance\n    self.epoch_loop.run(self._data_fetcher)\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/loops/training_epoch_loop.py\"\
+  , line 154, in run\n    self.on_advance_end(data_fetcher)\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/loops/training_epoch_loop.py\"\
+  , line 406, in on_advance_end\n    self.val_loop.run()\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/loops/utilities.py\"\
+  , line 179, in _decorator\n    return loop_run(self, *args, **kwargs)\n        \
+  \   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/loops/evaluation_loop.py\"\
+  , line 146, in run\n    self._evaluation_step(batch, batch_idx, dataloader_idx,\
+  \ dataloader_iter)\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/loops/evaluation_loop.py\"\
+  , line 441, in _evaluation_step\n    output = call._call_strategy_hook(trainer,\
+  \ hook_name, *step_args)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/trainer/call.py\"\
+  , line 329, in _call_strategy_hook\n    output = fn(*args, **kwargs)\n         \
+  \    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/lightning/pytorch/strategies/strategy.py\"\
+  , line 412, in validation_step\n    return self.lightning_module.validation_step(*args,\
+  \ **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/pconv/src/benchmark_logic.py\", line 342, in validation_step\n\
+  \    log_likelihoods = self.circuit(batch)\n                      ^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/pconv/cirkit/cirkit/backend/torch/circuits.py\"\
+  , line 240, in __call__\n    return super().__call__(x)\n           ^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/torch/nn/modules/module.py\"\
+  , line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n\
+  \           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/pconv/.conda/lib/python3.11/site-packages/torch/nn/modules/module.py\"\
+  , line 1786, in _call_impl\n    return forward_call(*args, **kwargs)\n         \
+  \  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/pconv/cirkit/cirkit/backend/torch/circuits.py\"\
+  , line 261, in forward\n    return self._evaluate_layers(x)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/pconv/cirkit/cirkit/backend/torch/circuits.py\"\
+  , line 273, in _evaluate_layers\n    y = self.evaluate(x)  # (O, B, K)\n       \
+  \ ^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/pconv/cirkit/cirkit/backend/torch/graph/modules.py\"\
+  , line 326, in evaluate\n    for module, inputs in self._address_book.lookup(module_outputs,\
+  \ in_graph=x):\n  File \"/home/s2893001/projects/pconv/cirkit/cirkit/backend/torch/circuits.py\"\
+  , line 46, in lookup\n    x = x[in_fold_idx_h]\n        ~^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError:\
+  \ CUDA out of memory. Tried to allocate 4.22 GiB. GPU 0 has a total capacity of\
+  \ 44.43 GiB of which 2.32 GiB is free. Including non-PyTorch memory, this process\
+  \ has 42.10 GiB memory in use. Of the allocated memory 41.67 GiB is allocated by\
+  \ PyTorch, and 115.52 MiB is reserved by PyTorch but unallocated. If reserved but\
+  \ unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True\
+  \ to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"

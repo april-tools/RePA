@@ -1,0 +1,17 @@
+command: 'cli.py run-exp --config {"circuit_type": "recurse", "recurse_size": [2,
+  2], "layer_type": "cp-t", "region_graph": "quad-graph", "num_units": 2048, "lr":
+  0.05, "dataset": "imagenet", "kernel_size": [4, 4], "batch_size": 20000, "tune_batch_size":
+  true, "early_stopping_delta": 30, "colour_transform": "ycc_lossless", "optimizer":
+  "Adam", "one_patch": true, "experiment_path": "experiments/recurse/test-large-64-imagenet/"}'
+end_datetime: '2026-04-10T05:02:14.729792'
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40S
+  total_memory_gb: 47.68
+hostname: scotia02.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-09T09:33:27.901189'
+status: SUCCESS

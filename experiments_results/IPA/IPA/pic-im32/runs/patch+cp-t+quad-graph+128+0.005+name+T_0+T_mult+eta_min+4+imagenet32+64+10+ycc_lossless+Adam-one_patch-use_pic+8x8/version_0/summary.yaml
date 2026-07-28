@@ -1,0 +1,18 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp-t",
+  "region_graph": "quad-graph", "num_units": 128, "lr": 0.005, "scheduler": {"name":
+  "cosine_annealing", "T_0": 500, "T_mult": 1, "eta_min": "1e-4"}, "accumulate_grad":
+  4, "dataset": "imagenet32", "kernel_size": [8, 8], "batch_size": 64, "early_stopping_delta":
+  10, "colour_transform": "ycc_lossless", "optimizer": "Adam", "one_patch": true,
+  "use_pic": true, "experiment_path": "experiments/article/bench-pic/"}'
+end_datetime: '2026-02-14T04:24:03.570063'
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40S
+  total_memory_gb: 47.68
+hostname: scotia03.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-02-14T02:51:34.093359'
+status: SUCCESS

@@ -1,0 +1,16 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp", "region_graph":
+  "quad-graph", "num_units": 256, "lr": 0.05, "accumulate_grad": 160, "dataset": "imagenet32",
+  "kernel_size": [2, 2], "batch_size": 128, "early_stopping_delta": 10, "colour_transform":
+  "ycc_lossless", "optimizer": "Adam", "one_patch": true, "experiment_path": "experiments/article/bench-adam/"}'
+end_datetime: '2026-02-07T03:46:47.533262'
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40S
+  total_memory_gb: 47.68
+hostname: scotia05.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-02-07T02:25:48.670635'
+status: SUCCESS

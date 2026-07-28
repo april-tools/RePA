@@ -1,0 +1,17 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp-t",
+  "region_graph": "quad-graph", "num_units": 512, "lr": 0.05, "dataset": "imagenet",
+  "kernel_size": [16, 16], "batch_size": 20000, "tune_batch_size": true, "early_stopping_delta":
+  30, "colour_transform": "ycc_lossless", "optimizer": "Adam", "one_patch": true,
+  "experiment_path": "experiments/article/bench-imagenet-64/"}'
+end_datetime: '2026-04-15T05:10:30.358483'
+gpu:
+  available: true
+  compute_capability: '9.0'
+  device_index: 0
+  multi_processor_count: 132
+  name: NVIDIA H200
+  total_memory_gb: 150.12
+hostname: herman.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-04-14T00:54:09.921245'
+status: SUCCESS

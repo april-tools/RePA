@@ -1,0 +1,26 @@
+clt_tree: null
+config:
+  batch_size: 20000
+  channel: 3
+  circuit_type: recurse
+  colour_transform: ycc_lossless
+  dataset: imagenet32
+  early_stopping_delta: 10
+  experiment_path: experiments/recurse/test-large-32
+  image_size: !!python/tuple
+  - 32
+  - 32
+  kernel_size:
+  - 2
+  - 2
+  layer_type: cp
+  lr: 0.05
+  num_units: 2048
+  one_patch: true
+  optimizer: Adam
+  recurse_size:
+  - 2
+  - 2
+  region_graph: quad-tree-2
+  tune_batch_size: true
+load_composite: false

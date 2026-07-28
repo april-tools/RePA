@@ -1,0 +1,24 @@
+command: 'cli.py run-exp --config {"circuit_type": "patch", "layer_type": "cp", "region_graph":
+  "chow-liu-tree", "num_units": 512, "lr": 1, "scheduler": {"name": "cosine_annealing",
+  "T_0": 20, "T_mult": 1, "eta_min": 0}, "accumulate_grad_em": 160, "dataset": "imagenet32",
+  "kernel_size": [32, 32], "batch_size": 128, "early_stopping_delta": 10, "colour_transform":
+  "ycc_lossless", "optimizer": "EM", "one_patch": true, "init": "pyjuice", "experiment_path":
+  "experiments/article/bench-em/"}'
+end_datetime: '2026-02-04T21:23:35.225354'
+exception: CUDA out of memory. Tried to allocate 802.00 MiB. GPU 0 has a total capacity
+  of 44.43 GiB of which 591.81 MiB is free. Including non-PyTorch memory, this process
+  has 43.85 GiB memory in use. Of the allocated memory 38.96 GiB is allocated by PyTorch,
+  and 4.57 GiB is reserved by PyTorch but unallocated. If reserved but unallocated
+  memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to
+  avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+gpu:
+  available: true
+  compute_capability: '8.6'
+  device_index: 0
+  multi_processor_count: 84
+  name: NVIDIA A40
+  total_memory_gb: 47.71
+hostname: crannog02.inf.ed.ac.uk
+python_version: 3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+start_datetime: '2026-02-04T20:42:41.826302'
+status: FAILED
