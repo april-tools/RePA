@@ -1,0 +1,48 @@
+model:
+  layer_type:
+    - cp
+  region_graph: chow-liu-tree
+  share_parameters:
+    - False
+  num_units:
+    - 1024
+    - 2048
+    - 4096
+optim:
+  - type: radam
+    lr:
+      - 0.25
+      - 0.1
+    batch_acc: 1
+dataset:
+  - adult
+  - beijing
+  - default
+  - diabetes
+  - magic
+  - news
+  - shoppers
+
+batch_size:
+  - 256
+  - 512
+stopping_delta:
+  - 10
+patience:
+  - 10
+epochs:
+  - 150
+
+scheduler:
+  - type: reduce-plateau
+    patience: 0
+    factor: 0.85
+    min_lr: 2e-4
+
+accelerator:
+  - "cuda"
+device:
+  - 1
+
+seed:
+  - 42

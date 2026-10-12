@@ -1,0 +1,49 @@
+model:
+  layer_type:
+    - cp
+    - cp-t
+  region_graph: chow-liu-tree
+  share_parameters:
+    - False
+    - True
+  num_units:
+    - 1024
+    - 2048
+    - 4096
+    - 8192
+optim:
+  - type: radam
+    lr:
+      - 0.1
+      - 0.25
+      - 0.5
+    batch_acc: 1
+dataset:
+  - adult
+  - beijing
+  - default
+
+batch_size:
+  - 256
+  - 512
+stopping_delta:
+  - 0
+patience:
+  - 10
+epochs:
+  - 150
+
+scheduler:
+  - type: reduce-plateau
+    patience: 0
+    factor: 0.85
+    min_lr: 2e-4
+  - type: none
+
+accelerator:
+  - "cuda"
+device:
+  - 1
+
+seed:
+  - 42
