@@ -25,11 +25,9 @@ dependencies = [
   "xgboost>=3.2.0",
 ]
 
-[tool.uv.workspace]
-members = ["cirkit"]
 
 [tool.uv.sources]
-libcirkit = { workspace = true }
+libcirkit = { git = "https://github.com/chbricout/cirkit.git", rev = "26b35c7" }
 torch = { index = "pytorch" }
 
 [[tool.uv.index]]

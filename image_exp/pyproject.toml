@@ -1,5 +1,5 @@
 [project]
-name = "recurse-patch-pc"
+name = "image_exp"
 version = "0.1.0"
 description = "convolution like PCs"
 authors = [{ name = "Charles Bricout", email = "bricout.charles@outlook.com" }]
