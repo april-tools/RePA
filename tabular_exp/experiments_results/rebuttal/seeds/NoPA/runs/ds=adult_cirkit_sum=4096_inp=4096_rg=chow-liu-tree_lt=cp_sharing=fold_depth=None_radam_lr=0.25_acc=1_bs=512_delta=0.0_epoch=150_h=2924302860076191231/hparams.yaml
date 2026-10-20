@@ -1,0 +1,270 @@
+data_info: !!python/object:src.dataset.dataset.DatasetInfo
+  feature_info:
+    age: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    capital.gain: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    capital.gain_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    capital.loss: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    capital.loss_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    education: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 16
+    education.num: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 16
+    fnlwgt: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    hours.per.week: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    income: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    marital.status: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 7
+    native.country: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 42
+    occupation: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 15
+    race: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 5
+    relationship: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 6
+    sex: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    workclass: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 9
+  feature_order:
+  - age
+  - workclass
+  - fnlwgt
+  - education
+  - education.num
+  - marital.status
+  - occupation
+  - relationship
+  - race
+  - sex
+  - capital.gain
+  - capital.loss
+  - hours.per.week
+  - native.country
+  - income
+  - capital.gain_is_inflated
+  - capital.loss_is_inflated
+  hclt_data: null
+  num_features: 17
+num_shared_layers: 2
+train_config: !!python/object:src.config_classes.TrainConfig
+  accelerator: cuda
+  batch_size: 512
+  dataset: adult
+  device: 1
+  epochs: 150
+  model: !!python/object:src.config_classes.CirkitConfig
+    disable_depth: null
+    layer_type: cp
+    num_input_units: 4096
+    num_sum_units: 4096
+    num_units: null
+    region_graph: chow-liu-tree
+    rg_json:
+      graph:
+      - inputs:
+        - 3
+        - 5
+        - 21
+        output: 4
+      - inputs:
+        - 0
+        - 6
+        output: 7
+      - inputs:
+        - 1
+        - 4
+        - 8
+        - 19
+        output: 9
+      - inputs:
+        - 7
+        - 10
+        - 14
+        output: 11
+      - inputs:
+        - 9
+        - 13
+        output: 14
+      - inputs:
+        - 15
+        - 23
+        - 25
+        output: 16
+      - inputs:
+        - 17
+        - 26
+        output: 18
+      - inputs:
+        - 2
+        - 12
+        - 20
+        output: 21
+      - inputs:
+        - 11
+        - 22
+        output: 23
+      - inputs:
+        - 18
+        - 24
+        output: 25
+      regions:
+        '0':
+          scope:
+          - 0
+        '1':
+          scope:
+          - 1
+        '10':
+          scope:
+          - 7
+        '11':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 12
+          - 13
+        '12':
+          scope:
+          - 8
+        '13':
+          scope:
+          - 9
+        '14':
+          scope:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 6
+          - 8
+          - 9
+          - 12
+          - 13
+        '15':
+          scope:
+          - 10
+        '16':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+        '17':
+          scope:
+          - 11
+        '18':
+          scope:
+          - 16
+          - 11
+        '19':
+          scope:
+          - 12
+        '2':
+          scope:
+          - 2
+        '20':
+          scope:
+          - 13
+        '21':
+          scope:
+          - 8
+          - 2
+          - 13
+        '22':
+          scope:
+          - 14
+        '23':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 12
+          - 13
+          - 14
+        '24':
+          scope:
+          - 15
+        '25':
+          scope:
+          - 16
+          - 11
+          - 15
+        '26':
+          scope:
+          - 16
+        '3':
+          scope:
+          - 3
+        '4':
+          scope:
+          - 2
+          - 3
+          - 4
+          - 8
+          - 13
+        '5':
+          scope:
+          - 4
+        '6':
+          scope:
+          - 5
+        '7':
+          scope:
+          - 0
+          - 5
+        '8':
+          scope:
+          - 6
+        '9':
+          scope:
+          - 1
+          - 2
+          - 3
+          - 4
+          - 6
+          - 8
+          - 12
+          - 13
+      roots:
+      - '16'
+    share_parameters: fold
+    sparsity: 0
+  optim: !!python/object:src.config_classes.RAdamConfig
+    batch_acc: 1
+    lr: 0.25
+  patience: 10
+  scheduler: !!python/object:src.config_classes.NoSchedulerConfig {}
+  seed: 89593092
+  stopping_delta: 0.0

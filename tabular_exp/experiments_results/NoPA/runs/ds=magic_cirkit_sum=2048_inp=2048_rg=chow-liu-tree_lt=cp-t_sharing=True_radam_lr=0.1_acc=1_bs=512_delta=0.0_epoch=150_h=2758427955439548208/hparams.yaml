@@ -1,0 +1,155 @@
+data_info: !!python/object:src.dataset.dataset.DatasetInfo
+  feature_info:
+    Alpha: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Asym: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Conc: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Conc1: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Dist: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Length: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    M3Long: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    M3Trans: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Size: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Width: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Width_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    class: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+  feature_order:
+  - Length
+  - Width
+  - Size
+  - Conc
+  - Conc1
+  - Asym
+  - M3Long
+  - M3Trans
+  - Alpha
+  - Dist
+  - class
+  - Width_is_inflated
+  hclt_data: null
+  num_features: 12
+num_shared_layers: 2
+train_config: !!python/object:src.config_classes.TrainConfig
+  accelerator: cuda
+  batch_size: 512
+  dataset: magic
+  device: 1
+  epochs: 150
+  model: !!python/object:src.config_classes.CirkitConfig
+    layer_type: cp-t
+    num_input_units: 2048
+    num_sum_units: 2048
+    num_units: null
+    region_graph: chow-liu-tree
+    rg_json:
+      graph:
+      - inputs:
+        - 0
+        - 13
+        output: 1
+      - inputs:
+        - 2
+        - 6
+        - 15
+        - 16
+        output: 3
+      - inputs:
+        - 1
+        - 4
+        - 5
+        - 7
+        output: 6
+      - inputs:
+        - 8
+        - 9
+        output: 10
+      - inputs:
+        - 10
+        - 11
+        - 12
+        - 14
+        output: 15
+      regions:
+        '0':
+          scope:
+          - 0
+        '1':
+          scope:
+          - 0
+          - 9
+        '10':
+          scope:
+          - 5
+          - 6
+        '11':
+          scope:
+          - 7
+        '12':
+          scope:
+          - 8
+        '13':
+          scope:
+          - 9
+        '14':
+          scope:
+          - 10
+        '15':
+          scope:
+          - 5
+          - 6
+          - 7
+          - 8
+          - 10
+        '16':
+          scope:
+          - 11
+        '2':
+          scope:
+          - 1
+        '3':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+        '4':
+          scope:
+          - 2
+        '5':
+          scope:
+          - 3
+        '6':
+          scope:
+          - 0
+          - 2
+          - 3
+          - 4
+          - 9
+        '7':
+          scope:
+          - 4
+        '8':
+          scope:
+          - 5
+        '9':
+          scope:
+          - 6
+      roots:
+      - '3'
+    share_parameters: true
+  optim: !!python/object:src.config_classes.RAdamConfig
+    batch_acc: 1
+    lr: 0.1
+  patience: 10
+  scheduler: !!python/object:src.config_classes.NoSchedulerConfig {}
+  seed: 42
+  stopping_delta: 0.0

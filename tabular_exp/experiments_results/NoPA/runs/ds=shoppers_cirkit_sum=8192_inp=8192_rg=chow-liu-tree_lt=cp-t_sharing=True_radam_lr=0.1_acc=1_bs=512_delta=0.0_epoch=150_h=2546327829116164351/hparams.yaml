@@ -1,0 +1,336 @@
+data_info: !!python/object:src.dataset.dataset.DatasetInfo
+  feature_info:
+    Administrative: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 27
+    Administrative_Duration: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Administrative_Duration_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    BounceRates: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    BounceRates_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    Browser: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 13
+    ExitRates: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ExitRates_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    Informational: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 17
+    Informational_Duration: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    Informational_Duration_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    Month: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 10
+    OperatingSystems: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 8
+    PageValues: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    PageValues_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ProductRelated: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ProductRelated_Duration: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ProductRelated_Duration_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    Region: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 9
+    Revenue: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    SpecialDay: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 6
+    TrafficType: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 20
+    VisitorType: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    Weekend: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+  feature_order:
+  - Administrative
+  - Administrative_Duration
+  - Informational
+  - Informational_Duration
+  - ProductRelated
+  - ProductRelated_Duration
+  - BounceRates
+  - ExitRates
+  - PageValues
+  - SpecialDay
+  - Month
+  - OperatingSystems
+  - Browser
+  - Region
+  - TrafficType
+  - VisitorType
+  - Weekend
+  - Revenue
+  - Administrative_Duration_is_inflated
+  - Informational_Duration_is_inflated
+  - ProductRelated_Duration_is_inflated
+  - BounceRates_is_inflated
+  - ExitRates_is_inflated
+  - PageValues_is_inflated
+  hclt_data: null
+  num_features: 24
+num_shared_layers: 4
+train_config: !!python/object:src.config_classes.TrainConfig
+  accelerator: cuda
+  batch_size: 512
+  dataset: shoppers
+  device: 1
+  epochs: 150
+  model: !!python/object:src.config_classes.CirkitConfig
+    layer_type: cp-t
+    num_input_units: 8192
+    num_sum_units: 8192
+    num_units: null
+    region_graph: chow-liu-tree
+    rg_json:
+      graph:
+      - inputs:
+        - 0
+        - 1
+        - 29
+        output: 2
+      - inputs:
+        - 3
+        - 4
+        - 30
+        output: 5
+      - inputs:
+        - 6
+        - 7
+        - 32
+        output: 8
+      - inputs:
+        - 9
+        - 26
+        output: 10
+      - inputs:
+        - 11
+        - 35
+        output: 12
+      - inputs:
+        - 13
+        - 28
+        - 36
+        output: 14
+      - inputs:
+        - 15
+        - 27
+        output: 16
+      - inputs:
+        - 16
+        - 17
+        output: 18
+      - inputs:
+        - 19
+        - 20
+        - 22
+        output: 21
+      - inputs:
+        - 18
+        - 21
+        - 23
+        output: 24
+      - inputs:
+        - 24
+        - 25
+        output: 26
+      - inputs:
+        - 14
+        - 31
+        output: 32
+      - inputs:
+        - 2
+        - 5
+        - 8
+        - 10
+        - 12
+        - 33
+        output: 34
+      regions:
+        '0':
+          scope:
+          - 0
+        '1':
+          scope:
+          - 1
+        '10':
+          scope:
+          - 6
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+        '11':
+          scope:
+          - 7
+        '12':
+          scope:
+          - 22
+          - 7
+        '13':
+          scope:
+          - 8
+        '14':
+          scope:
+          - 8
+          - 17
+          - 23
+        '15':
+          scope:
+          - 9
+        '16':
+          scope:
+          - 16
+          - 9
+        '17':
+          scope:
+          - 10
+        '18':
+          scope:
+          - 16
+          - 9
+          - 10
+        '19':
+          scope:
+          - 11
+        '2':
+          scope:
+          - 0
+          - 1
+          - 18
+        '20':
+          scope:
+          - 12
+        '21':
+          scope:
+          - 11
+          - 12
+          - 13
+        '22':
+          scope:
+          - 13
+        '23':
+          scope:
+          - 14
+        '24':
+          scope:
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 16
+        '25':
+          scope:
+          - 15
+        '26':
+          scope:
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+        '27':
+          scope:
+          - 16
+        '28':
+          scope:
+          - 17
+        '29':
+          scope:
+          - 18
+        '3':
+          scope:
+          - 2
+        '30':
+          scope:
+          - 19
+        '31':
+          scope:
+          - 20
+        '32':
+          scope:
+          - 8
+          - 17
+          - 20
+          - 23
+        '33':
+          scope:
+          - 21
+        '34':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 21
+          - 22
+          - 23
+        '35':
+          scope:
+          - 22
+        '36':
+          scope:
+          - 23
+        '4':
+          scope:
+          - 3
+        '5':
+          scope:
+          - 19
+          - 2
+          - 3
+        '6':
+          scope:
+          - 4
+        '7':
+          scope:
+          - 5
+        '8':
+          scope:
+          - 4
+          - 5
+          - 8
+          - 17
+          - 20
+          - 23
+        '9':
+          scope:
+          - 6
+      roots:
+      - '34'
+    share_parameters: true
+  optim: !!python/object:src.config_classes.RAdamConfig
+    batch_acc: 1
+    lr: 0.1
+  patience: 10
+  scheduler: !!python/object:src.config_classes.ReduceLROnPlateauConfig
+    factor: 0.85
+    min_lr: 0.0002
+    patience: 0
+  seed: 42
+  stopping_delta: 0.0

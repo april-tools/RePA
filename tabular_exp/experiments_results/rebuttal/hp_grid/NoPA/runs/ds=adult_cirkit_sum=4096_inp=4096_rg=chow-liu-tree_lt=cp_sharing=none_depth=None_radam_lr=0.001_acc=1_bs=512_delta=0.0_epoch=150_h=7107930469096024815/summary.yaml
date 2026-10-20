@@ -1,0 +1,22 @@
+command: /home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/submitit/core/_submit.py
+  /home/s2893001/projects/TabSa/submitit_logs
+end_datetime: '2026-10-19T19:24:48.089807'
+git:
+  branch: main
+  commit_hash: 0708f5dcdfc46b76099b1df2ff188ef8d298ffb8
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40S
+  total_memory_gb: 47.67
+hash: 7107930469096024815
+hostname: scotia08.inf.ed.ac.uk
+performance_status: SUCCESS
+python_version: 3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43)
+  [GCC 11.2.0]
+sample_status: SUCCESS
+start_datetime: '2026-10-19T17:12:29.109502'
+task_id: '10'
+train_status: SUCCESS

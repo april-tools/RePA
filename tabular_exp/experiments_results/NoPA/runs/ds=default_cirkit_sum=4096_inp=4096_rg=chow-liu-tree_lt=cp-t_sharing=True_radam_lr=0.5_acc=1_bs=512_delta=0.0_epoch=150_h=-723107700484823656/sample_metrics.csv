@@ -1,0 +1,2 @@
+,xgboost (C2ST),xgboost (AUC),logistic_regression (C2ST),logistic_regression (AUC)
+0,0.0706274773662553,0.9646862613168723,0.9105335637860082,0.5447332181069959

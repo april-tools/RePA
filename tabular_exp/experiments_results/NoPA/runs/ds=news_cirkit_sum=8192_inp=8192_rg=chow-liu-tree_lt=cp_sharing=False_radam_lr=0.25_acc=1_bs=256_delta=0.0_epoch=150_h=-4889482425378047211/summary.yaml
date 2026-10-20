@@ -1,0 +1,98 @@
+command: /home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/submitit/core/_submit.py
+  /home/s2893001/projects/TabSa/submitit_logs
+end_datetime: '2026-06-23T17:50:01.885694'
+exception: CUDA out of memory. Tried to allocate 18.25 GiB. GPU 0 has a total capacity
+  of 44.39 GiB of which 15.47 GiB is free. Including non-PyTorch memory, this process
+  has 28.92 GiB memory in use. Of the allocated memory 28.40 GiB is allocated by PyTorch,
+  and 36.65 MiB is reserved by PyTorch but unallocated. If reserved but unallocated
+  memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to
+  avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+exception_type: OutOfMemoryError
+git:
+  branch: main
+  commit_hash: 9553dc5c546ee12688b1c05bee6f41cb98c01048
+gpu:
+  available: true
+  compute_capability: '8.9'
+  device_index: 0
+  multi_processor_count: 142
+  name: NVIDIA L40S
+  total_memory_gb: 47.67
+hash: -4889482425378047211
+hostname: scotia04.inf.ed.ac.uk
+performance_status: PENDING
+python_version: 3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43)
+  [GCC 11.2.0]
+sample_status: PENDING
+start_datetime: '2026-06-23T17:49:30.508539'
+task_id: '168'
+trace: "Traceback (most recent call last):\n  File \"/home/s2893001/projects/TabSa/src/train.py\"\
+  , line 116, in __call__\n    trainer.validate(train_mod, datamodule=datamodule)\n\
+  \  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 702, in validate\n    return call._call_and_handle_interrupt(\n         \
+  \  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/trainer/call.py\"\
+  , line 49, in _call_and_handle_interrupt\n    return trainer_fn(*args, **kwargs)\n\
+  \           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 745, in _validate_impl\n    results = self._run(model, ckpt_path=ckpt_path,\
+  \ weights_only=weights_only)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 1079, in _run\n    results = self._run_stage()\n              ^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/trainer/trainer.py\"\
+  , line 1116, in _run_stage\n    return self._evaluation_loop.run()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/loops/utilities.py\"\
+  , line 179, in _decorator\n    return loop_run(self, *args, **kwargs)\n        \
+  \   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/loops/evaluation_loop.py\"\
+  , line 146, in run\n    self._evaluation_step(batch, batch_idx, dataloader_idx,\
+  \ dataloader_iter)\n  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/loops/evaluation_loop.py\"\
+  , line 441, in _evaluation_step\n    output = call._call_strategy_hook(trainer,\
+  \ hook_name, *step_args)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/trainer/call.py\"\
+  , line 329, in _call_strategy_hook\n    output = fn(*args, **kwargs)\n         \
+  \    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/lightning/pytorch/strategies/strategy.py\"\
+  , line 412, in validation_step\n    return self.lightning_module.validation_step(*args,\
+  \ **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/src/train_module.py\", line 93, in validation_step\n\
+  \    lls = self.forward(batch)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/src/train_module.py\"\
+  , line 76, in forward\n    return self.model.log_likelihood(batch[0])\n        \
+  \   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/src/models/circuit.py\"\
+  , line 71, in log_likelihood\n    return self.marginal_query(\n           ^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/queries.py\"\
+  , line 103, in __call__\n    output = self._circuit.evaluate(\n             ^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/graph/modules.py\"\
+  , line 333, in evaluate\n    y = module_fn(module, *inputs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/queries.py\"\
+  , line 116, in _layer_fn\n    output = layer(x)  # (F, B, Ko)\n             ^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/layers/inner.py\"\
+  , line 50, in __call__\n    return super().__call__(x)\n           ^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\"\
+  , line 1778, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n\
+  \           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\"\
+  , line 1789, in _call_impl\n    return forward_call(*args, **kwargs)\n         \
+  \  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/layers/inner.py\"\
+  , line 270, in forward\n    weight = self.weight()\n             ^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/parameters/parameter.py\"\
+  , line 178, in __call__\n    return super().__call__()\n           ^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\"\
+  , line 1778, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n\
+  \           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\"\
+  , line 1789, in _call_impl\n    return forward_call(*args, **kwargs)\n         \
+  \  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/parameters/parameter.py\"\
+  , line 188, in forward\n    return self.evaluate()\n           ^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/graph/modules.py\"\
+  , line 331, in evaluate\n    y = module(*inputs)\n        ^^^^^^^^^^^^^^^\n  File\
+  \ \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/parameters/nodes.py\"\
+  , line 336, in __call__\n    return super().__call__(x)\n           ^^^^^^^^^^^^^^^^^^^\n\
+  \  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\"\
+  , line 1778, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n\
+  \           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\"\
+  , line 1789, in _call_impl\n    return forward_call(*args, **kwargs)\n         \
+  \  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/s2893001/projects/TabSa/cirkit/cirkit/backend/torch/parameters/nodes.py\"\
+  , line 772, in forward\n    return torch.softmax(x, dim=self.dim + 1)\n        \
+  \   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory.\
+  \ Tried to allocate 18.25 GiB. GPU 0 has a total capacity of 44.39 GiB of which\
+  \ 15.47 GiB is free. Including non-PyTorch memory, this process has 28.92 GiB memory\
+  \ in use. Of the allocated memory 28.40 GiB is allocated by PyTorch, and 36.65 MiB\
+  \ is reserved by PyTorch but unallocated. If reserved but unallocated memory is\
+  \ large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.\
+  \  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"
+train_status: FAILED

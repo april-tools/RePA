@@ -1,0 +1,481 @@
+data_info: !!python/object:src.dataset.dataset.DatasetInfo
+  feature_info:
+    AGE: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    BILL_AMT1: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    BILL_AMT2: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    BILL_AMT3: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    BILL_AMT4: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    BILL_AMT5: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    BILL_AMT6: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    EDUCATION: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 7
+    LIMIT_BAL: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    MARRIAGE: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    PAY_0: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 11
+    PAY_2: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 11
+    PAY_3: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 11
+    PAY_4: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 11
+    PAY_5: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 10
+    PAY_6: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 10
+    PAY_AMT1: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    PAY_AMT1_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    PAY_AMT2: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    PAY_AMT2_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    PAY_AMT3: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    PAY_AMT3_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    PAY_AMT4: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    PAY_AMT4_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    PAY_AMT5: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    PAY_AMT5_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    PAY_AMT6: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    PAY_AMT6_is_inflated: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    SEX: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    default payment next month: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+  feature_order:
+  - LIMIT_BAL
+  - SEX
+  - EDUCATION
+  - MARRIAGE
+  - AGE
+  - PAY_0
+  - PAY_2
+  - PAY_3
+  - PAY_4
+  - PAY_5
+  - PAY_6
+  - BILL_AMT1
+  - BILL_AMT2
+  - BILL_AMT3
+  - BILL_AMT4
+  - BILL_AMT5
+  - BILL_AMT6
+  - PAY_AMT1
+  - PAY_AMT2
+  - PAY_AMT3
+  - PAY_AMT4
+  - PAY_AMT5
+  - PAY_AMT6
+  - default payment next month
+  - PAY_AMT1_is_inflated
+  - PAY_AMT2_is_inflated
+  - PAY_AMT3_is_inflated
+  - PAY_AMT4_is_inflated
+  - PAY_AMT5_is_inflated
+  - PAY_AMT6_is_inflated
+  hclt_data: null
+  num_features: 30
+num_shared_layers: null
+train_config: !!python/object:src.config_classes.TrainConfig
+  accelerator: cuda
+  batch_size: 512
+  dataset: default
+  device: 1
+  epochs: 150
+  model: !!python/object:src.config_classes.CirkitConfig
+    layer_type: cp-t
+    num_input_units: 1024
+    num_sum_units: 1024
+    num_units: null
+    region_graph: chow-liu-tree
+    rg_json:
+      graph:
+      - inputs:
+        - 0
+        - 2
+        - 4
+        output: 1
+      - inputs:
+        - 3
+        - 7
+        output: 4
+      - inputs:
+        - 5
+        - 6
+        output: 7
+      - inputs:
+        - 8
+        - 40
+        output: 9
+      - inputs:
+        - 9
+        - 10
+        - 42
+        output: 11
+      - inputs:
+        - 11
+        - 12
+        - 44
+        output: 13
+      - inputs:
+        - 13
+        - 14
+        - 46
+        output: 15
+      - inputs:
+        - 15
+        - 16
+        output: 17
+      - inputs:
+        - 17
+        - 18
+        - 28
+        output: 19
+      - inputs:
+        - 20
+        - 21
+        output: 22
+      - inputs:
+        - 22
+        - 23
+        output: 24
+      - inputs:
+        - 24
+        - 25
+        output: 26
+      - inputs:
+        - 26
+        - 27
+        - 30
+        - 48
+        output: 28
+      - inputs:
+        - 29
+        - 50
+        output: 30
+      - inputs:
+        - 1
+        - 33
+        output: 34
+      - inputs:
+        - 36
+        - 39
+        output: 37
+      - inputs:
+        - 38
+        - 51
+        output: 39
+      - inputs:
+        - 31
+        - 41
+        output: 42
+      - inputs:
+        - 32
+        - 43
+        output: 44
+      - inputs:
+        - 34
+        - 45
+        output: 46
+      - inputs:
+        - 35
+        - 47
+        output: 48
+      - inputs:
+        - 37
+        - 49
+        output: 50
+      regions:
+        '0':
+          scope:
+          - 0
+        '1':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+        '10':
+          scope:
+          - 6
+        '11':
+          scope:
+          - 5
+          - 6
+          - 17
+          - 23
+          - 24
+        '12':
+          scope:
+          - 7
+        '13':
+          scope:
+          - 5
+          - 6
+          - 7
+          - 17
+          - 18
+          - 23
+          - 24
+          - 25
+        '14':
+          scope:
+          - 8
+        '15':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 17
+          - 18
+          - 19
+          - 23
+          - 24
+          - 25
+          - 26
+        '16':
+          scope:
+          - 9
+        '17':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 17
+          - 18
+          - 19
+          - 23
+          - 24
+          - 25
+          - 26
+        '18':
+          scope:
+          - 10
+        '19':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 21
+          - 22
+          - 23
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 29
+        '2':
+          scope:
+          - 1
+        '20':
+          scope:
+          - 11
+        '21':
+          scope:
+          - 12
+        '22':
+          scope:
+          - 11
+          - 12
+        '23':
+          scope:
+          - 13
+        '24':
+          scope:
+          - 11
+          - 12
+          - 13
+        '25':
+          scope:
+          - 14
+        '26':
+          scope:
+          - 11
+          - 12
+          - 13
+          - 14
+        '27':
+          scope:
+          - 15
+        '28':
+          scope:
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 20
+          - 21
+          - 22
+          - 27
+          - 28
+          - 29
+        '29':
+          scope:
+          - 16
+        '3':
+          scope:
+          - 2
+        '30':
+          scope:
+          - 16
+          - 21
+          - 22
+          - 28
+          - 29
+        '31':
+          scope:
+          - 17
+        '32':
+          scope:
+          - 18
+        '33':
+          scope:
+          - 19
+        '34':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 19
+        '35':
+          scope:
+          - 20
+        '36':
+          scope:
+          - 21
+        '37':
+          scope:
+          - 29
+          - 21
+          - 22
+        '38':
+          scope:
+          - 22
+        '39':
+          scope:
+          - 29
+          - 22
+        '4':
+          scope:
+          - 2
+          - 3
+          - 4
+        '40':
+          scope:
+          - 23
+        '41':
+          scope:
+          - 24
+        '42':
+          scope:
+          - 24
+          - 17
+        '43':
+          scope:
+          - 25
+        '44':
+          scope:
+          - 25
+          - 18
+        '45':
+          scope:
+          - 26
+        '46':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 19
+          - 26
+        '47':
+          scope:
+          - 27
+        '48':
+          scope:
+          - 27
+          - 20
+        '49':
+          scope:
+          - 28
+        '5':
+          scope:
+          - 3
+        '50':
+          scope:
+          - 29
+          - 28
+          - 21
+          - 22
+        '51':
+          scope:
+          - 29
+        '6':
+          scope:
+          - 4
+        '7':
+          scope:
+          - 3
+          - 4
+        '8':
+          scope:
+          - 5
+        '9':
+          scope:
+          - 5
+          - 23
+      roots:
+      - '19'
+    share_parameters: false
+  optim: !!python/object:src.config_classes.RAdamConfig
+    batch_acc: 1
+    lr: 0.1
+  patience: 10
+  scheduler: !!python/object:src.config_classes.ReduceLROnPlateauConfig
+    factor: 0.85
+    min_lr: 0.0002
+    patience: 0
+  seed: 42
+  stopping_delta: 0.0

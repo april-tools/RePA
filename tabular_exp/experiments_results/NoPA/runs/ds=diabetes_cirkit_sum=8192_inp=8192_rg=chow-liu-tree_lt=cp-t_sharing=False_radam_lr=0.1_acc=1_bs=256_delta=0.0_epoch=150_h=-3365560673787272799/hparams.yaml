@@ -1,0 +1,538 @@
+data_info: !!python/object:src.dataset.dataset.DatasetInfo
+  feature_info:
+    A1Cresult: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    acarbose: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    admission_source_id: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 16
+    admission_type_id: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 8
+    age: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 10
+    change: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    chlorpropamide: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    diabetesMed: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    diag_1: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 670
+    diag_2: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 695
+    diag_3: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 716
+    discharge_disposition_id: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 26
+    gender: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    glimepiride: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    glipizide: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    glyburide: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    glyburide-metformin: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    insulin: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    max_glu_serum: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    metformin: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    miglitol: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    nateglinide: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    num_lab_procedures: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    num_medications: !!python/object:src.dataset.dataset.ContinuousFeature {}
+    num_procedures: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 7
+    number_diagnoses: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 16
+    number_emergency: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 28
+    number_inpatient: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 20
+    number_outpatient: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 38
+    pioglitazone: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    race: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 6
+    readmitted: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    repaglinide: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    rosiglitazone: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    time_in_hospital: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 14
+    tolazamide: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    tolbutamide: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+  feature_order:
+  - num_lab_procedures
+  - num_medications
+  - number_outpatient
+  - number_emergency
+  - number_inpatient
+  - age
+  - time_in_hospital
+  - num_procedures
+  - number_diagnoses
+  - race
+  - gender
+  - admission_type_id
+  - discharge_disposition_id
+  - admission_source_id
+  - diag_1
+  - diag_2
+  - diag_3
+  - max_glu_serum
+  - A1Cresult
+  - metformin
+  - repaglinide
+  - nateglinide
+  - chlorpropamide
+  - glimepiride
+  - glipizide
+  - glyburide
+  - tolbutamide
+  - pioglitazone
+  - rosiglitazone
+  - acarbose
+  - miglitol
+  - tolazamide
+  - insulin
+  - glyburide-metformin
+  - change
+  - diabetesMed
+  - readmitted
+  hclt_data: null
+  num_features: 37
+num_shared_layers: null
+train_config: !!python/object:src.config_classes.TrainConfig
+  accelerator: cuda
+  batch_size: 256
+  dataset: diabetes
+  device: 1
+  epochs: 150
+  model: !!python/object:src.config_classes.CirkitConfig
+    layer_type: cp-t
+    num_input_units: 8192
+    num_sum_units: 8192
+    num_units: null
+    region_graph: chow-liu-tree
+    rg_json:
+      graph:
+      - inputs:
+        - 2
+        - 3
+        output: 4
+      - inputs:
+        - 4
+        - 5
+        output: 6
+      - inputs:
+        - 7
+        - 14
+        - 30
+        output: 8
+      - inputs:
+        - 1
+        - 9
+        output: 10
+      - inputs:
+        - 11
+        - 23
+        output: 12
+      - inputs:
+        - 12
+        - 16
+        - 21
+        output: 17
+      - inputs:
+        - 8
+        - 10
+        - 17
+        - 18
+        - 54
+        output: 19
+      - inputs:
+        - 20
+        - 28
+        output: 21
+      - inputs:
+        - 0
+        - 22
+        - 25
+        output: 23
+      - inputs:
+        - 24
+        - 27
+        output: 25
+      - inputs:
+        - 13
+        - 26
+        output: 27
+      - inputs:
+        - 29
+        - 47
+        output: 30
+      - inputs:
+        - 15
+        - 34
+        - 38
+        - 44
+        - 45
+        output: 39
+      - inputs:
+        - 39
+        - 42
+        output: 43
+      - inputs:
+        - 46
+        - 50
+        - 52
+        output: 47
+      - inputs:
+        - 40
+        - 41
+        - 43
+        - 49
+        output: 50
+      - inputs:
+        - 31
+        - 32
+        - 33
+        - 35
+        - 36
+        - 37
+        - 48
+        - 51
+        output: 52
+      - inputs:
+        - 6
+        - 53
+        output: 54
+      regions:
+        '0':
+          scope:
+          - 0
+        '1':
+          scope:
+          - 1
+        '10':
+          scope:
+          - 1
+          - 6
+        '11':
+          scope:
+          - 7
+        '12':
+          scope:
+          - 0
+          - 7
+          - 8
+          - 14
+          - 15
+          - 16
+        '13':
+          scope:
+          - 8
+        '14':
+          scope:
+          - 9
+        '15':
+          scope:
+          - 10
+        '16':
+          scope:
+          - 11
+        '17':
+          scope:
+          - 0
+          - 7
+          - 8
+          - 11
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+        '18':
+          scope:
+          - 12
+        '19':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 21
+          - 22
+          - 23
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 29
+          - 30
+          - 31
+          - 32
+          - 33
+          - 34
+          - 35
+          - 36
+        '2':
+          scope:
+          - 2
+        '20':
+          scope:
+          - 13
+        '21':
+          scope:
+          - 17
+          - 13
+        '22':
+          scope:
+          - 14
+        '23':
+          scope:
+          - 0
+          - 8
+          - 14
+          - 15
+          - 16
+        '24':
+          scope:
+          - 15
+        '25':
+          scope:
+          - 16
+          - 8
+          - 15
+        '26':
+          scope:
+          - 16
+        '27':
+          scope:
+          - 8
+          - 16
+        '28':
+          scope:
+          - 17
+        '29':
+          scope:
+          - 18
+        '3':
+          scope:
+          - 3
+        '30':
+          scope:
+          - 10
+          - 18
+          - 19
+          - 20
+          - 21
+          - 22
+          - 23
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 29
+          - 30
+          - 31
+          - 32
+          - 33
+          - 34
+          - 35
+        '31':
+          scope:
+          - 19
+        '32':
+          scope:
+          - 20
+        '33':
+          scope:
+          - 21
+        '34':
+          scope:
+          - 22
+        '35':
+          scope:
+          - 23
+        '36':
+          scope:
+          - 24
+        '37':
+          scope:
+          - 25
+        '38':
+          scope:
+          - 26
+        '39':
+          scope:
+          - 10
+          - 22
+          - 26
+          - 30
+          - 31
+        '4':
+          scope:
+          - 2
+          - 3
+        '40':
+          scope:
+          - 27
+        '41':
+          scope:
+          - 28
+        '42':
+          scope:
+          - 29
+        '43':
+          scope:
+          - 10
+          - 22
+          - 26
+          - 29
+          - 30
+          - 31
+        '44':
+          scope:
+          - 30
+        '45':
+          scope:
+          - 31
+        '46':
+          scope:
+          - 32
+        '47':
+          scope:
+          - 32
+          - 33
+          - 34
+          - 35
+          - 10
+          - 19
+          - 20
+          - 21
+          - 22
+          - 23
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 29
+          - 30
+          - 31
+        '48':
+          scope:
+          - 33
+        '49':
+          scope:
+          - 34
+        '5':
+          scope:
+          - 4
+        '50':
+          scope:
+          - 34
+          - 10
+          - 22
+          - 26
+          - 27
+          - 28
+          - 29
+          - 30
+          - 31
+        '51':
+          scope:
+          - 35
+        '52':
+          scope:
+          - 33
+          - 35
+          - 19
+          - 20
+          - 21
+          - 23
+          - 24
+          - 25
+        '53':
+          scope:
+          - 36
+        '54':
+          scope:
+          - 2
+          - 3
+          - 4
+          - 36
+        '6':
+          scope:
+          - 2
+          - 3
+          - 4
+        '7':
+          scope:
+          - 5
+        '8':
+          scope:
+          - 5
+          - 9
+          - 10
+          - 18
+          - 19
+          - 20
+          - 21
+          - 22
+          - 23
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 29
+          - 30
+          - 31
+          - 32
+          - 33
+          - 34
+          - 35
+        '9':
+          scope:
+          - 6
+      roots:
+      - '19'
+    share_parameters: false
+  optim: !!python/object:src.config_classes.RAdamConfig
+    batch_acc: 1
+    lr: 0.1
+  patience: 10
+  scheduler: !!python/object:src.config_classes.NoSchedulerConfig {}
+  seed: 42
+  stopping_delta: 0.0

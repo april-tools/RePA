@@ -1,0 +1,1187 @@
+data_info: !!python/object:src.dataset.dataset.DatasetInfo
+  feature_info:
+    ' LDA_00': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' LDA_01': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' LDA_02': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' LDA_03': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' LDA_04': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' abs_title_sentiment_polarity': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' abs_title_sentiment_polarity_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    ' abs_title_subjectivity': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' abs_title_subjectivity_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    ' average_token_length': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' average_token_length_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' avg_negative_polarity': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' avg_negative_polarity_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    ' avg_positive_polarity': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' avg_positive_polarity_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' global_rate_negative_words': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' global_rate_negative_words_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' global_rate_positive_words': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' global_rate_positive_words_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' global_sentiment_polarity': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' global_subjectivity': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' global_subjectivity_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' kw_avg_avg': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' kw_avg_avg_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' kw_avg_max': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' kw_avg_max_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    ' kw_avg_min': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' kw_avg_min_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' kw_max_avg': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' kw_max_avg_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' kw_max_max': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 34
+    ' kw_max_min': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' kw_max_min_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' kw_min_avg': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' kw_min_max': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' kw_min_max_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' kw_min_min': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 23
+    ' max_negative_polarity': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 49
+    ' max_positive_polarity': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 38
+    ' min_negative_polarity': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' min_positive_polarity': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 33
+    ' n_non_stop_unique_tokens': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' n_non_stop_unique_tokens_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' n_non_stop_words': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 4
+    ' n_tokens_content': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' n_tokens_content_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' n_tokens_title': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 20
+    ' n_unique_tokens': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' n_unique_tokens_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' num_hrefs': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' num_imgs': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' num_imgs_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' num_keywords': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 10
+    ' num_self_hrefs': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' num_videos': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' num_videos_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' rate_negative_words': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' rate_negative_words_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' rate_positive_words': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' rate_positive_words_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    ' self_reference_avg_sharess': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' self_reference_avg_sharess_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' self_reference_max_shares': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' self_reference_max_shares_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' self_reference_min_shares': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' self_reference_min_shares_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 2
+    ' shares': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' timedelta': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' title_sentiment_polarity': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' title_subjectivity': !!python/object:src.dataset.dataset.ContinuousFeature {}
+    ' title_subjectivity_is_inflated': !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 3
+    data_channel: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 6
+    weekday: !!python/object:src.dataset.dataset.DiscreteFeature
+      num_categories: 7
+  feature_order:
+  - ' timedelta'
+  - ' n_tokens_title'
+  - ' n_tokens_content'
+  - ' n_unique_tokens'
+  - ' n_non_stop_words'
+  - ' n_non_stop_unique_tokens'
+  - ' num_hrefs'
+  - ' num_self_hrefs'
+  - ' num_imgs'
+  - ' num_videos'
+  - ' average_token_length'
+  - ' num_keywords'
+  - ' kw_min_min'
+  - ' kw_max_min'
+  - ' kw_avg_min'
+  - ' kw_min_max'
+  - ' kw_max_max'
+  - ' kw_avg_max'
+  - ' kw_min_avg'
+  - ' kw_max_avg'
+  - ' kw_avg_avg'
+  - ' self_reference_min_shares'
+  - ' self_reference_max_shares'
+  - ' self_reference_avg_sharess'
+  - ' LDA_00'
+  - ' LDA_01'
+  - ' LDA_02'
+  - ' LDA_03'
+  - ' LDA_04'
+  - ' global_subjectivity'
+  - ' global_sentiment_polarity'
+  - ' global_rate_positive_words'
+  - ' global_rate_negative_words'
+  - ' rate_positive_words'
+  - ' rate_negative_words'
+  - ' avg_positive_polarity'
+  - ' min_positive_polarity'
+  - ' max_positive_polarity'
+  - ' avg_negative_polarity'
+  - ' min_negative_polarity'
+  - ' max_negative_polarity'
+  - ' title_subjectivity'
+  - ' title_sentiment_polarity'
+  - ' abs_title_subjectivity'
+  - ' abs_title_sentiment_polarity'
+  - ' shares'
+  - data_channel
+  - weekday
+  - ' n_tokens_content_is_inflated'
+  - ' n_unique_tokens_is_inflated'
+  - ' n_non_stop_unique_tokens_is_inflated'
+  - ' num_imgs_is_inflated'
+  - ' num_videos_is_inflated'
+  - ' average_token_length_is_inflated'
+  - ' kw_max_min_is_inflated'
+  - ' kw_avg_min_is_inflated'
+  - ' kw_min_max_is_inflated'
+  - ' kw_avg_max_is_inflated'
+  - ' kw_max_avg_is_inflated'
+  - ' kw_avg_avg_is_inflated'
+  - ' self_reference_min_shares_is_inflated'
+  - ' self_reference_max_shares_is_inflated'
+  - ' self_reference_avg_sharess_is_inflated'
+  - ' global_subjectivity_is_inflated'
+  - ' global_rate_positive_words_is_inflated'
+  - ' global_rate_negative_words_is_inflated'
+  - ' rate_positive_words_is_inflated'
+  - ' rate_negative_words_is_inflated'
+  - ' avg_positive_polarity_is_inflated'
+  - ' avg_negative_polarity_is_inflated'
+  - ' title_subjectivity_is_inflated'
+  - ' abs_title_subjectivity_is_inflated'
+  - ' abs_title_sentiment_polarity_is_inflated'
+  hclt_data: null
+  num_features: 73
+num_shared_layers: null
+train_config: !!python/object:src.config_classes.TrainConfig
+  accelerator: cuda
+  batch_size: 256
+  dataset: news
+  device: 1
+  epochs: 150
+  model: !!python/object:src.config_classes.CirkitConfig
+    layer_type: cp
+    num_input_units: 1024
+    num_sum_units: 1024
+    num_units: null
+    region_graph: chow-liu-tree
+    rg_json:
+      graph:
+      - inputs:
+        - 0
+        - 2
+        - 18
+        output: 1
+      - inputs:
+        - 3
+        - 6
+        output: 4
+      - inputs:
+        - 5
+        - 9
+        - 81
+        output: 6
+      - inputs:
+        - 7
+        - 15
+        - 35
+        - 45
+        output: 8
+      - inputs:
+        - 13
+        - 82
+        output: 14
+      - inputs:
+        - 16
+        - 41
+        output: 17
+      - inputs:
+        - 19
+        - 84
+        output: 20
+      - inputs:
+        - 20
+        - 21
+        - 85
+        output: 22
+      - inputs:
+        - 23
+        - 89
+        output: 24
+      - inputs:
+        - 1
+        - 22
+        - 25
+        - 76
+        output: 26
+      - inputs:
+        - 26
+        - 27
+        output: 28
+      - inputs:
+        - 29
+        - 87
+        output: 30
+      - inputs:
+        - 28
+        - 30
+        - 31
+        - 32
+        output: 33
+      - inputs:
+        - 34
+        - 94
+        output: 35
+      - inputs:
+        - 36
+        - 38
+        - 95
+        - 96
+        output: 37
+      - inputs:
+        - 17
+        - 39
+        output: 40
+      - inputs:
+        - 47
+        - 52
+        output: 48
+      - inputs:
+        - 49
+        - 65
+        output: 50
+      - inputs:
+        - 50
+        - 51
+        - 54
+        output: 52
+      - inputs:
+        - 46
+        - 53
+        output: 54
+      - inputs:
+        - 55
+        - 58
+        - 98
+        - 102
+        output: 56
+      - inputs:
+        - 57
+        - 75
+        output: 58
+      - inputs:
+        - 10
+        - 48
+        - 56
+        - 59
+        output: 60
+      - inputs:
+        - 8
+        - 62
+        - 77
+        - 78
+        - 79
+        - 83
+        - 97
+        - 99
+        - 100
+        - 101
+        - 103
+        output: 63
+      - inputs:
+        - 4
+        - 61
+        - 63
+        - 64
+        output: 65
+      - inputs:
+        - 66
+        - 107
+        output: 67
+      - inputs:
+        - 60
+        - 68
+        - 109
+        output: 69
+      - inputs:
+        - 71
+        - 105
+        output: 72
+      - inputs:
+        - 14
+        - 33
+        - 40
+        - 42
+        - 43
+        - 44
+        - 73
+        - 74
+        output: 75
+      - inputs:
+        - 12
+        - 80
+        output: 81
+      - inputs:
+        - 24
+        - 86
+        output: 87
+      - inputs:
+        - 88
+        - 91
+        output: 89
+      - inputs:
+        - 90
+        - 92
+        output: 91
+      - inputs:
+        - 11
+        - 37
+        - 93
+        output: 94
+      - inputs:
+        - 67
+        - 104
+        output: 105
+      - inputs:
+        - 70
+        - 106
+        output: 107
+      - inputs:
+        - 72
+        - 108
+        output: 109
+      regions:
+        '0':
+          scope:
+          - 0
+        '1':
+          scope:
+          - 0
+          - 1
+          - 12
+        '10':
+          scope:
+          - 6
+        '100':
+          scope:
+          - 66
+        '101':
+          scope:
+          - 67
+        '102':
+          scope:
+          - 68
+        '103':
+          scope:
+          - 69
+        '104':
+          scope:
+          - 70
+        '105':
+          scope:
+          - 41
+          - 43
+          - 70
+          - 71
+        '106':
+          scope:
+          - 71
+        '107':
+          scope:
+          - 43
+          - 71
+        '108':
+          scope:
+          - 72
+        '109':
+          scope:
+          - 70
+          - 71
+          - 72
+          - 41
+          - 43
+          - 44
+        '11':
+          scope:
+          - 7
+        '12':
+          scope:
+          - 8
+        '13':
+          scope:
+          - 9
+        '14':
+          scope:
+          - 9
+          - 52
+        '15':
+          scope:
+          - 10
+        '16':
+          scope:
+          - 11
+        '17':
+          scope:
+          - 25
+          - 11
+        '18':
+          scope:
+          - 12
+        '19':
+          scope:
+          - 13
+        '2':
+          scope:
+          - 1
+        '20':
+          scope:
+          - 13
+          - 54
+        '21':
+          scope:
+          - 14
+        '22':
+          scope:
+          - 55
+          - 13
+          - 54
+          - 14
+        '23':
+          scope:
+          - 15
+        '24':
+          scope:
+          - 57
+          - 58
+          - 59
+          - 15
+        '25':
+          scope:
+          - 16
+        '26':
+          scope:
+          - 0
+          - 1
+          - 12
+          - 13
+          - 14
+          - 47
+          - 16
+          - 54
+          - 55
+        '27':
+          scope:
+          - 17
+        '28':
+          scope:
+          - 0
+          - 1
+          - 12
+          - 13
+          - 14
+          - 47
+          - 16
+          - 17
+          - 54
+          - 55
+        '29':
+          scope:
+          - 18
+        '3':
+          scope:
+          - 2
+        '30':
+          scope:
+          - 15
+          - 18
+          - 56
+          - 57
+          - 58
+          - 59
+        '31':
+          scope:
+          - 19
+        '32':
+          scope:
+          - 20
+        '33':
+          scope:
+          - 0
+          - 1
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 47
+          - 54
+          - 55
+          - 56
+          - 57
+          - 58
+          - 59
+        '34':
+          scope:
+          - 21
+        '35':
+          scope:
+          - 7
+          - 21
+          - 22
+          - 23
+          - 60
+          - 61
+          - 62
+        '36':
+          scope:
+          - 22
+        '37':
+          scope:
+          - 22
+          - 61
+          - 62
+          - 23
+        '38':
+          scope:
+          - 23
+        '39':
+          scope:
+          - 24
+        '4':
+          scope:
+          - 2
+          - 3
+          - 5
+          - 8
+          - 51
+        '40':
+          scope:
+          - 24
+          - 25
+          - 11
+        '41':
+          scope:
+          - 25
+        '42':
+          scope:
+          - 26
+        '43':
+          scope:
+          - 27
+        '44':
+          scope:
+          - 28
+        '45':
+          scope:
+          - 29
+        '46':
+          scope:
+          - 30
+        '47':
+          scope:
+          - 31
+        '48':
+          scope:
+          - 2
+          - 3
+          - 4
+          - 5
+          - 7
+          - 8
+          - 10
+          - 21
+          - 22
+          - 23
+          - 29
+          - 30
+          - 31
+          - 32
+          - 33
+          - 34
+          - 38
+          - 39
+          - 40
+          - 48
+          - 49
+          - 50
+          - 51
+          - 53
+          - 60
+          - 61
+          - 62
+          - 63
+          - 65
+          - 66
+          - 67
+          - 69
+        '49':
+          scope:
+          - 32
+        '5':
+          scope:
+          - 3
+        '50':
+          scope:
+          - 2
+          - 3
+          - 4
+          - 5
+          - 7
+          - 8
+          - 10
+          - 21
+          - 22
+          - 23
+          - 29
+          - 32
+          - 38
+          - 39
+          - 40
+          - 48
+          - 49
+          - 50
+          - 51
+          - 53
+          - 60
+          - 61
+          - 62
+          - 63
+          - 65
+          - 66
+          - 67
+          - 69
+        '51':
+          scope:
+          - 33
+        '52':
+          scope:
+          - 2
+          - 3
+          - 4
+          - 5
+          - 7
+          - 8
+          - 10
+          - 21
+          - 22
+          - 23
+          - 29
+          - 30
+          - 32
+          - 33
+          - 34
+          - 38
+          - 39
+          - 40
+          - 48
+          - 49
+          - 50
+          - 51
+          - 53
+          - 60
+          - 61
+          - 62
+          - 63
+          - 65
+          - 66
+          - 67
+          - 69
+        '53':
+          scope:
+          - 34
+        '54':
+          scope:
+          - 34
+          - 30
+        '55':
+          scope:
+          - 35
+        '56':
+          scope:
+          - 0
+          - 1
+          - 9
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 35
+          - 36
+          - 45
+          - 46
+          - 47
+          - 52
+          - 54
+          - 55
+          - 56
+          - 57
+          - 58
+          - 59
+          - 64
+          - 68
+        '57':
+          scope:
+          - 36
+        '58':
+          scope:
+          - 0
+          - 1
+          - 9
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 36
+          - 45
+          - 46
+          - 47
+          - 52
+          - 54
+          - 55
+          - 56
+          - 57
+          - 58
+          - 59
+        '59':
+          scope:
+          - 37
+        '6':
+          scope:
+          - 8
+          - 3
+          - 51
+          - 5
+        '60':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 21
+          - 22
+          - 23
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 29
+          - 30
+          - 31
+          - 32
+          - 33
+          - 34
+          - 35
+          - 36
+          - 37
+          - 38
+          - 39
+          - 40
+          - 45
+          - 46
+          - 47
+          - 48
+          - 49
+          - 50
+          - 51
+          - 52
+          - 53
+          - 54
+          - 55
+          - 56
+          - 57
+          - 58
+          - 59
+          - 60
+          - 61
+          - 62
+          - 63
+          - 64
+          - 65
+          - 66
+          - 67
+          - 68
+          - 69
+        '61':
+          scope:
+          - 38
+        '62':
+          scope:
+          - 39
+        '63':
+          scope:
+          - 4
+          - 7
+          - 10
+          - 21
+          - 22
+          - 23
+          - 29
+          - 39
+          - 48
+          - 49
+          - 50
+          - 53
+          - 60
+          - 61
+          - 62
+          - 63
+          - 65
+          - 66
+          - 67
+          - 69
+        '64':
+          scope:
+          - 40
+        '65':
+          scope:
+          - 2
+          - 3
+          - 4
+          - 5
+          - 7
+          - 8
+          - 10
+          - 21
+          - 22
+          - 23
+          - 29
+          - 38
+          - 39
+          - 40
+          - 48
+          - 49
+          - 50
+          - 51
+          - 53
+          - 60
+          - 61
+          - 62
+          - 63
+          - 65
+          - 66
+          - 67
+          - 69
+        '66':
+          scope:
+          - 41
+        '67':
+          scope:
+          - 41
+          - 43
+          - 71
+        '68':
+          scope:
+          - 42
+        '69':
+          scope:
+          - 0
+          - 1
+          - 2
+          - 3
+          - 4
+          - 5
+          - 6
+          - 7
+          - 8
+          - 9
+          - 10
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 21
+          - 22
+          - 23
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 29
+          - 30
+          - 31
+          - 32
+          - 33
+          - 34
+          - 35
+          - 36
+          - 37
+          - 38
+          - 39
+          - 40
+          - 41
+          - 42
+          - 43
+          - 44
+          - 45
+          - 46
+          - 47
+          - 48
+          - 49
+          - 50
+          - 51
+          - 52
+          - 53
+          - 54
+          - 55
+          - 56
+          - 57
+          - 58
+          - 59
+          - 60
+          - 61
+          - 62
+          - 63
+          - 64
+          - 65
+          - 66
+          - 67
+          - 68
+          - 69
+          - 70
+          - 71
+          - 72
+        '7':
+          scope:
+          - 4
+        '70':
+          scope:
+          - 43
+        '71':
+          scope:
+          - 44
+        '72':
+          scope:
+          - 70
+          - 71
+          - 41
+          - 43
+          - 44
+        '73':
+          scope:
+          - 45
+        '74':
+          scope:
+          - 46
+        '75':
+          scope:
+          - 0
+          - 1
+          - 9
+          - 11
+          - 12
+          - 13
+          - 14
+          - 15
+          - 16
+          - 17
+          - 18
+          - 19
+          - 20
+          - 24
+          - 25
+          - 26
+          - 27
+          - 28
+          - 45
+          - 46
+          - 47
+          - 52
+          - 54
+          - 55
+          - 56
+          - 57
+          - 58
+          - 59
+        '76':
+          scope:
+          - 47
+        '77':
+          scope:
+          - 48
+        '78':
+          scope:
+          - 49
+        '79':
+          scope:
+          - 50
+        '8':
+          scope:
+          - 4
+          - 7
+          - 10
+          - 61
+          - 21
+          - 22
+          - 23
+          - 60
+          - 29
+          - 62
+        '80':
+          scope:
+          - 51
+        '81':
+          scope:
+          - 8
+          - 51
+        '82':
+          scope:
+          - 52
+        '83':
+          scope:
+          - 53
+        '84':
+          scope:
+          - 54
+        '85':
+          scope:
+          - 55
+        '86':
+          scope:
+          - 56
+        '87':
+          scope:
+          - 15
+          - 56
+          - 57
+          - 58
+          - 59
+        '88':
+          scope:
+          - 57
+        '89':
+          scope:
+          - 57
+          - 58
+          - 59
+        '9':
+          scope:
+          - 5
+        '90':
+          scope:
+          - 58
+        '91':
+          scope:
+          - 58
+          - 59
+        '92':
+          scope:
+          - 59
+        '93':
+          scope:
+          - 60
+        '94':
+          scope:
+          - 7
+          - 22
+          - 23
+          - 60
+          - 61
+          - 62
+        '95':
+          scope:
+          - 61
+        '96':
+          scope:
+          - 62
+        '97':
+          scope:
+          - 63
+        '98':
+          scope:
+          - 64
+        '99':
+          scope:
+          - 65
+      roots:
+      - '69'
+    share_parameters: false
+  optim: !!python/object:src.config_classes.RAdamConfig
+    batch_acc: 1
+    lr: 0.25
+  patience: 10
+  scheduler: !!python/object:src.config_classes.NoSchedulerConfig {}
+  seed: 42
+  stopping_delta: 0.0

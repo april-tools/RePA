@@ -1,0 +1,22 @@
+command: /home/s2893001/projects/TabSa/.venv/lib/python3.12/site-packages/submitit/core/_submit.py
+  /home/s2893001/projects/TabSa/submitit_logs
+end_datetime: '2026-06-23T00:14:09.060302'
+git:
+  branch: main
+  commit_hash: 9553dc5c546ee12688b1c05bee6f41cb98c01048
+gpu:
+  available: true
+  compute_capability: '8.6'
+  device_index: 0
+  multi_processor_count: 84
+  name: NVIDIA A40
+  total_memory_gb: 47.7
+hash: -1709126916128445096
+hostname: crannog06.inf.ed.ac.uk
+performance_status: SUCCESS
+python_version: 3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43)
+  [GCC 11.2.0]
+sample_status: SUCCESS
+start_datetime: '2026-06-22T23:10:57.035463'
+task_id: '265'
+train_status: SUCCESS
