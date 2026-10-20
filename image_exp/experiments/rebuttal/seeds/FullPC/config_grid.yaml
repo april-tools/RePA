@@ -1,0 +1,33 @@
+circuit_type:
+  - patch
+layer_type:
+  - cp-t
+region_graph:
+  - quad-graph
+num_units:
+  - 512
+lr:
+  - 0.05
+dataset:
+  - imagenet32
+kernel_size:
+  - [32,32]
+batch_size:
+  - 20_000
+tune_batch_size:
+  - True
+early_stopping_delta:
+  - 10
+colour_transform:
+  - ycc_lossless
+optimizer:
+  - Adam
+one_patch:
+  - True
+seed:
+  - 43245344
+  - 90385430
+  - 27342395
+  - 75438594
+  - 89593092
+  - 64327432

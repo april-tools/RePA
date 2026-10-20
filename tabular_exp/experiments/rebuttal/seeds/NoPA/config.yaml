@@ -3,31 +3,22 @@ model:
     - cp
   region_graph: chow-liu-tree
   share_parameters:
-    - False
+    - none
+    - fold
   num_units:
-    - 1024
-    - 2048
     - 4096
 optim:
   - type: radam
     lr:
       - 0.25
-      - 0.1
     batch_acc: 1
 dataset:
   - adult
-  - beijing
-  - default
-  - diabetes
-  - magic
-  - news
-  - shoppers
 
 batch_size:
-  - 256
   - 512
 stopping_delta:
-  - 10
+  - 0
 patience:
   - 10
 epochs:
@@ -38,6 +29,7 @@ scheduler:
     patience: 0
     factor: 0.85
     min_lr: 2e-4
+  - type: none
 
 accelerator:
   - "cuda"
@@ -45,4 +37,9 @@ device:
   - 1
 
 seed:
-  - 42
+  - 43245344
+  - 90385430
+  - 27342395
+  - 75438594
+  - 89593092
+  - 64327432
